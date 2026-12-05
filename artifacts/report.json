@@ -1,0 +1,2046 @@
+{
+  "seed": 42,
+  "source": "https://opendata.cern.ch/record/328/files/atlas-higgs-challenge-2014-v2.csv.gz",
+  "source_sha256": "f370a6c17b2c8f552fb4620385cf8667f9943a5b1afb3f7c6ead84510d04a8dc",
+  "pool_rows": 250000,
+  "sample_rows": 60000,
+  "split_rows": {
+    "train": 36000,
+    "validation": 12000,
+    "test": 12000
+  },
+  "features": [
+    "DER_mass_MMC",
+    "DER_mass_transverse_met_lep",
+    "DER_mass_vis",
+    "DER_pt_h",
+    "DER_deltaeta_jet_jet",
+    "DER_mass_jet_jet",
+    "DER_prodeta_jet_jet",
+    "DER_deltar_tau_lep",
+    "DER_pt_tot",
+    "DER_sum_pt",
+    "DER_pt_ratio_lep_tau",
+    "DER_met_phi_centrality",
+    "DER_lep_eta_centrality",
+    "PRI_tau_pt",
+    "PRI_tau_eta",
+    "PRI_tau_phi",
+    "PRI_lep_pt",
+    "PRI_lep_eta",
+    "PRI_lep_phi",
+    "PRI_met",
+    "PRI_met_phi",
+    "PRI_met_sumet",
+    "PRI_jet_num",
+    "PRI_jet_leading_pt",
+    "PRI_jet_leading_eta",
+    "PRI_jet_leading_phi",
+    "PRI_jet_subleading_pt",
+    "PRI_jet_subleading_eta",
+    "PRI_jet_subleading_phi",
+    "PRI_jet_all_pt"
+  ],
+  "models": {
+    "Logistic regression": {
+      "slug": "logistic_regression",
+      "seconds": 0.1369951670003502,
+      "validation": {
+        "threshold": 0.44,
+        "roc_auc": 0.817228868310037,
+        "average_precision": 0.6709805112459674,
+        "accuracy": 0.75275,
+        "precision": 0.6385862987170177,
+        "recall": 0.6415369649805448,
+        "signal_yield": 427.1397766630339,
+        "background_yield": 41021.63342400034,
+        "ams": 2.1050368957003918,
+        "confusion_matrix": [
+          [
+            6395,
+            1493
+          ],
+          [
+            1474,
+            2638
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.44,
+        "roc_auc": 0.8224421447936481,
+        "average_precision": 0.6823160838223749,
+        "accuracy": 0.75625,
+        "precision": 0.6458589333988695,
+        "recall": 0.6391050583657587,
+        "signal_yield": 411.5951985508848,
+        "background_yield": 42744.712106249804,
+        "ams": 1.9873928076213476,
+        "confusion_matrix": [
+          [
+            6447,
+            1441
+          ],
+          [
+            1484,
+            2628
+          ]
+        ]
+      },
+      "validation_threshold_curve": [
+        {
+          "threshold": 0.01,
+          "signal_yield": 687.3660227672505,
+          "background_yield": 403731.97873601207,
+          "ams": 1.0814661904392595
+        },
+        {
+          "threshold": 0.02,
+          "signal_yield": 687.1063239237336,
+          "background_yield": 393230.54208006454,
+          "ams": 1.0953890695418218
+        },
+        {
+          "threshold": 0.03,
+          "signal_yield": 686.6974634867538,
+          "background_yield": 373774.27393150365,
+          "ams": 1.1228507528209024
+        },
+        {
+          "threshold": 0.04,
+          "signal_yield": 686.0349110050473,
+          "background_yield": 350554.6235172549,
+          "ams": 1.1582988274785146
+        },
+        {
+          "threshold": 0.05,
+          "signal_yield": 685.5560850960097,
+          "background_yield": 329196.55150128185,
+          "ams": 1.1944229160111504
+        },
+        {
+          "threshold": 0.060000000000000005,
+          "signal_yield": 684.3779856234551,
+          "background_yield": 311760.4059467275,
+          "ams": 1.225236183699717
+        },
+        {
+          "threshold": 0.06999999999999999,
+          "signal_yield": 683.702090961194,
+          "background_yield": 293834.18662220653,
+          "ams": 1.2607822071920318
+        },
+        {
+          "threshold": 0.08,
+          "signal_yield": 682.5167082738794,
+          "background_yield": 281858.9152669618,
+          "ams": 1.2850338567019242
+        },
+        {
+          "threshold": 0.09,
+          "signal_yield": 680.8971829867307,
+          "background_yield": 267567.8020304008,
+          "ams": 1.3157472261236787
+        },
+        {
+          "threshold": 0.09999999999999999,
+          "signal_yield": 679.2995421218648,
+          "background_yield": 256399.17664720363,
+          "ams": 1.340920244813484
+        },
+        {
+          "threshold": 0.11,
+          "signal_yield": 677.7571611875253,
+          "background_yield": 243590.1232717954,
+          "ams": 1.3725689289932872
+        },
+        {
+          "threshold": 0.12,
+          "signal_yield": 676.152184940895,
+          "background_yield": 230568.727174664,
+          "ams": 1.4074169886749657
+        },
+        {
+          "threshold": 0.13,
+          "signal_yield": 673.6348670310217,
+          "background_yield": 218737.85136105257,
+          "ams": 1.4395607153558092
+        },
+        {
+          "threshold": 0.14,
+          "signal_yield": 670.7859025929836,
+          "background_yield": 205355.66254780127,
+          "ams": 1.479393975354858
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "signal_yield": 667.8982964225349,
+          "background_yield": 195199.84590563684,
+          "ams": 1.5108178471180844
+        },
+        {
+          "threshold": 0.16,
+          "signal_yield": 666.5011742184683,
+          "background_yield": 184735.65651858802,
+          "ams": 1.5497190876306122
+        },
+        {
+          "threshold": 0.17,
+          "signal_yield": 665.2917683952678,
+          "background_yield": 174260.33004216166,
+          "ams": 1.5926650435170566
+        },
+        {
+          "threshold": 0.18000000000000002,
+          "signal_yield": 659.5392506072825,
+          "background_yield": 166641.10958778078,
+          "ams": 1.614546129334528
+        },
+        {
+          "threshold": 0.19,
+          "signal_yield": 654.7749598083813,
+          "background_yield": 156905.74368647824,
+          "ams": 1.651798951644918
+        },
+        {
+          "threshold": 0.2,
+          "signal_yield": 651.6609433576518,
+          "background_yield": 149389.6090397747,
+          "ams": 1.684735386568382
+        },
+        {
+          "threshold": 0.21000000000000002,
+          "signal_yield": 648.911190979706,
+          "background_yield": 141432.74574616988,
+          "ams": 1.7241035864524383
+        },
+        {
+          "threshold": 0.22,
+          "signal_yield": 644.9859829654273,
+          "background_yield": 134602.35807980044,
+          "ams": 1.7565541706215921
+        },
+        {
+          "threshold": 0.23,
+          "signal_yield": 639.882710256597,
+          "background_yield": 128886.7334992482,
+          "ams": 1.780822706509824
+        },
+        {
+          "threshold": 0.24000000000000002,
+          "signal_yield": 630.1996392791744,
+          "background_yield": 121673.02845790402,
+          "ams": 1.8050486861654478
+        },
+        {
+          "threshold": 0.25,
+          "signal_yield": 621.4182985656694,
+          "background_yield": 116170.83261481646,
+          "ams": 1.821504844600323
+        },
+        {
+          "threshold": 0.26,
+          "signal_yield": 615.5937983150334,
+          "background_yield": 109393.49960025425,
+          "ams": 1.859396921754674
+        },
+        {
+          "threshold": 0.27,
+          "signal_yield": 608.5898526198671,
+          "background_yield": 103202.88862155922,
+          "ams": 1.892482086511585
+        },
+        {
+          "threshold": 0.28,
+          "signal_yield": 598.1263217509169,
+          "background_yield": 97265.56494054174,
+          "ams": 1.9157854898215643
+        },
+        {
+          "threshold": 0.29000000000000004,
+          "signal_yield": 590.4012006809494,
+          "background_yield": 92972.27051527098,
+          "ams": 1.9341427672773714
+        },
+        {
+          "threshold": 0.3,
+          "signal_yield": 575.3997892933787,
+          "background_yield": 88634.98370746885,
+          "ams": 1.9305177140767003
+        },
+        {
+          "threshold": 0.31,
+          "signal_yield": 567.5986437855588,
+          "background_yield": 83563.5458180072,
+          "ams": 1.9611754629142661
+        },
+        {
+          "threshold": 0.32,
+          "signal_yield": 560.0406137011427,
+          "background_yield": 78133.03150305575,
+          "ams": 2.0010450903765498
+        },
+        {
+          "threshold": 0.33,
+          "signal_yield": 549.6915751124409,
+          "background_yield": 75013.44363535848,
+          "ams": 2.0044329481305514
+        },
+        {
+          "threshold": 0.34,
+          "signal_yield": 540.0044621598166,
+          "background_yield": 71496.63711899395,
+          "ams": 2.0168747270725977
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "signal_yield": 527.2426013345023,
+          "background_yield": 67487.10218540466,
+          "ams": 2.026767786898125
+        },
+        {
+          "threshold": 0.36000000000000004,
+          "signal_yield": 516.4920029125822,
+          "background_yield": 64570.49568202069,
+          "ams": 2.029717342454866
+        },
+        {
+          "threshold": 0.37,
+          "signal_yield": 505.29785735146606,
+          "background_yield": 62084.49901906295,
+          "ams": 2.0250393541546687
+        },
+        {
+          "threshold": 0.38,
+          "signal_yield": 492.9316365055871,
+          "background_yield": 58328.70740720241,
+          "ams": 2.0379729369703345
+        },
+        {
+          "threshold": 0.39,
+          "signal_yield": 485.1231903940056,
+          "background_yield": 55418.91892894523,
+          "ams": 2.0575583896608736
+        },
+        {
+          "threshold": 0.4,
+          "signal_yield": 471.6681323599704,
+          "background_yield": 52477.46497289446,
+          "ams": 2.055702315903981
+        },
+        {
+          "threshold": 0.41000000000000003,
+          "signal_yield": 460.38736835067766,
+          "background_yield": 49310.67642245043,
+          "ams": 2.069833067061679
+        },
+        {
+          "threshold": 0.42000000000000004,
+          "signal_yield": 447.336467154789,
+          "background_yield": 46596.10117176444,
+          "ams": 2.0688089437463457
+        },
+        {
+          "threshold": 0.43,
+          "signal_yield": 436.79358366342063,
+          "background_yield": 43518.11662422103,
+          "ams": 2.0901015624436003
+        },
+        {
+          "threshold": 0.44,
+          "signal_yield": 427.1397766630339,
+          "background_yield": 41021.63342400034,
+          "ams": 2.1050368957003918
+        },
+        {
+          "threshold": 0.45,
+          "signal_yield": 412.42529371642166,
+          "background_yield": 39189.80805226993,
+          "ams": 2.079430624382311
+        },
+        {
+          "threshold": 0.46,
+          "signal_yield": 400.8002641840312,
+          "background_yield": 37271.514712490185,
+          "ams": 2.072076763140415
+        },
+        {
+          "threshold": 0.47000000000000003,
+          "signal_yield": 387.5802550119981,
+          "background_yield": 35213.4645427801,
+          "ams": 2.0613515125670157
+        },
+        {
+          "threshold": 0.48000000000000004,
+          "signal_yield": 374.53137880071813,
+          "background_yield": 33165.02844279496,
+          "ams": 2.0524304515935383
+        },
+        {
+          "threshold": 0.49,
+          "signal_yield": 357.59065269440123,
+          "background_yield": 30919.262002639578,
+          "ams": 2.029400352418793
+        },
+        {
+          "threshold": 0.5,
+          "signal_yield": 344.16078188419726,
+          "background_yield": 28690.42710931047,
+          "ams": 2.0274617771250956
+        },
+        {
+          "threshold": 0.51,
+          "signal_yield": 332.65695316819085,
+          "background_yield": 26364.229461388473,
+          "ams": 2.04407851301164
+        },
+        {
+          "threshold": 0.52,
+          "signal_yield": 318.39934215232745,
+          "background_yield": 24242.052867004055,
+          "ams": 2.040101374438554
+        },
+        {
+          "threshold": 0.53,
+          "signal_yield": 307.19984342203713,
+          "background_yield": 22969.022446981082,
+          "ams": 2.0220497601963685
+        },
+        {
+          "threshold": 0.54,
+          "signal_yield": 294.6072122958773,
+          "background_yield": 21627.100132804415,
+          "ams": 1.998309450266989
+        },
+        {
+          "threshold": 0.55,
+          "signal_yield": 281.36517958954954,
+          "background_yield": 20092.415475353668,
+          "ams": 1.979875193947591
+        },
+        {
+          "threshold": 0.56,
+          "signal_yield": 267.96140906684474,
+          "background_yield": 18330.422534285477,
+          "ams": 1.9738546025484835
+        },
+        {
+          "threshold": 0.5700000000000001,
+          "signal_yield": 251.96100278985148,
+          "background_yield": 16615.2057020184,
+          "ams": 1.9492086588000908
+        },
+        {
+          "threshold": 0.5800000000000001,
+          "signal_yield": 233.20746378334226,
+          "background_yield": 14794.96980253316,
+          "ams": 1.9116327229161827
+        },
+        {
+          "threshold": 0.59,
+          "signal_yield": 214.87750814434602,
+          "background_yield": 13704.043886081985,
+          "ams": 1.8301216101388436
+        },
+        {
+          "threshold": 0.6,
+          "signal_yield": 200.14309620405373,
+          "background_yield": 12316.758395586367,
+          "ams": 1.7978242956967387
+        },
+        {
+          "threshold": 0.61,
+          "signal_yield": 191.2105515234756,
+          "background_yield": 11390.698295193579,
+          "ams": 1.7858248901759728
+        },
+        {
+          "threshold": 0.62,
+          "signal_yield": 177.67884220595914,
+          "background_yield": 10493.950689774772,
+          "ams": 1.7287884140807972
+        },
+        {
+          "threshold": 0.63,
+          "signal_yield": 162.8745343496148,
+          "background_yield": 9412.517698692518,
+          "ams": 1.6731145413021056
+        },
+        {
+          "threshold": 0.64,
+          "signal_yield": 148.66615907648605,
+          "background_yield": 8657.66120309151,
+          "ams": 1.5923066310986096
+        },
+        {
+          "threshold": 0.65,
+          "signal_yield": 139.6283259810196,
+          "background_yield": 8012.441383719128,
+          "ams": 1.5544175964463793
+        },
+        {
+          "threshold": 0.66,
+          "signal_yield": 126.98029581232187,
+          "background_yield": 7406.328051082606,
+          "ams": 1.4703122270446234
+        },
+        {
+          "threshold": 0.67,
+          "signal_yield": 115.78079708203146,
+          "background_yield": 6552.300218841521,
+          "ams": 1.4250787516589658
+        },
+        {
+          "threshold": 0.68,
+          "signal_yield": 103.75681677464144,
+          "background_yield": 5537.518157490349,
+          "ams": 1.3887428771012766
+        },
+        {
+          "threshold": 0.6900000000000001,
+          "signal_yield": 92.78374571363332,
+          "background_yield": 5085.60454186512,
+          "ams": 1.2958776144777646
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "signal_yield": 85.70983454640916,
+          "background_yield": 4804.908654795197,
+          "ams": 1.2315604483708475
+        },
+        {
+          "threshold": 0.7100000000000001,
+          "signal_yield": 77.21141507666374,
+          "background_yield": 4006.7603178452855,
+          "ams": 1.214397946634918
+        },
+        {
+          "threshold": 0.72,
+          "signal_yield": 71.42349679582645,
+          "background_yield": 3697.1040384912603,
+          "ams": 1.1693325084035933
+        },
+        {
+          "threshold": 0.73,
+          "signal_yield": 66.87951453939272,
+          "background_yield": 3329.8112319838083,
+          "ams": 1.153432742085589
+        },
+        {
+          "threshold": 0.74,
+          "signal_yield": 58.8213140242775,
+          "background_yield": 2977.3045705877994,
+          "ams": 1.0727017546857378
+        },
+        {
+          "threshold": 0.75,
+          "signal_yield": 50.55133921440729,
+          "background_yield": 2595.7538601278457,
+          "ams": 0.9871218183555487
+        },
+        {
+          "threshold": 0.76,
+          "signal_yield": 45.34874211746,
+          "background_yield": 2318.0687517364686,
+          "ams": 0.9368422382347553
+        },
+        {
+          "threshold": 0.77,
+          "signal_yield": 40.51776186406209,
+          "background_yield": 1831.7139149925813,
+          "ams": 0.9407050940467335
+        },
+        {
+          "threshold": 0.78,
+          "signal_yield": 35.64082188549084,
+          "background_yield": 1677.6931620030268,
+          "ams": 0.864535903123713
+        },
+        {
+          "threshold": 0.79,
+          "signal_yield": 31.04154492052792,
+          "background_yield": 1554.117784279973,
+          "ams": 0.7823147238363997
+        },
+        {
+          "threshold": 0.8,
+          "signal_yield": 26.591446938029375,
+          "background_yield": 1307.0189788364748,
+          "ams": 0.7302881298776585
+        },
+        {
+          "threshold": 0.81,
+          "signal_yield": 23.38537192494167,
+          "background_yield": 1174.3349720921333,
+          "ams": 0.6773093728256796
+        },
+        {
+          "threshold": 0.8200000000000001,
+          "signal_yield": 20.974531900919168,
+          "background_yield": 1039.6974469678123,
+          "ams": 0.645243195562663
+        },
+        {
+          "threshold": 0.8300000000000001,
+          "signal_yield": 19.6930834540475,
+          "background_yield": 846.5056584591497,
+          "ams": 0.6703428291778042
+        },
+        {
+          "threshold": 0.8400000000000001,
+          "signal_yield": 17.579887604317708,
+          "background_yield": 762.7581223606916,
+          "ams": 0.6300281905890063
+        },
+        {
+          "threshold": 0.85,
+          "signal_yield": 16.254573972887293,
+          "background_yield": 673.9056319320041,
+          "ams": 0.6191140136825399
+        },
+        {
+          "threshold": 0.86,
+          "signal_yield": 14.851942098633126,
+          "background_yield": 551.2278008470771,
+          "ams": 0.6241871925776032
+        },
+        {
+          "threshold": 0.87,
+          "signal_yield": 13.71235464146292,
+          "background_yield": 492.7537046744417,
+          "ams": 0.6088045722709847
+        },
+        {
+          "threshold": 0.88,
+          "signal_yield": 12.042653763924587,
+          "background_yield": 428.28064460981875,
+          "ams": 0.5726314075331432
+        },
+        {
+          "threshold": 0.89,
+          "signal_yield": 11.3612668204775,
+          "background_yield": 390.06159924689587,
+          "ams": 0.5653624154847852
+        },
+        {
+          "threshold": 0.9,
+          "signal_yield": 10.628644532704374,
+          "background_yield": 375.9282695552333,
+          "ams": 0.5385787176592356
+        },
+        {
+          "threshold": 0.91,
+          "signal_yield": 9.34717869683125,
+          "background_yield": 317.6831216088729,
+          "ams": 0.51393494418492
+        },
+        {
+          "threshold": 0.92,
+          "signal_yield": 8.270186551951667,
+          "background_yield": 243.6142411020333,
+          "ams": 0.5165274234627322
+        },
+        {
+          "threshold": 0.93,
+          "signal_yield": 7.20052978883646,
+          "background_yield": 164.15832586303335,
+          "ams": 0.5419261304923632
+        },
+        {
+          "threshold": 0.9400000000000001,
+          "signal_yield": 6.217456695895001,
+          "background_yield": 102.21049906796458,
+          "ams": 0.5816442516411776
+        },
+        {
+          "threshold": 0.9500000000000001,
+          "signal_yield": 5.567393492095417,
+          "background_yield": 94.27156878125625,
+          "ams": 0.5404695117727628
+        },
+        {
+          "threshold": 0.9600000000000001,
+          "signal_yield": 4.1408254269625,
+          "background_yield": 61.72965994219374,
+          "ams": 0.48432528446858714
+        },
+        {
+          "threshold": 0.97,
+          "signal_yield": 3.235035798841876,
+          "background_yield": 35.44539404109791,
+          "ams": 0.4743507617235499
+        },
+        {
+          "threshold": 0.98,
+          "signal_yield": 2.4284060638091667,
+          "background_yield": 24.533249731127086,
+          "ams": 0.4085336115775091
+        },
+        {
+          "threshold": 0.99,
+          "signal_yield": 1.2335238981097916,
+          "background_yield": 21.308850401335416,
+          "ams": 0.21902765780887387
+        }
+      ]
+    },
+    "XGBoost": {
+      "slug": "xgboost",
+      "seconds": 0.4502528339999117,
+      "validation": {
+        "threshold": 0.88,
+        "roc_auc": 0.9051615614714958,
+        "average_precision": 0.8461014538355369,
+        "accuracy": 0.7421666666666666,
+        "precision": 0.9669724770642202,
+        "recall": 0.25632295719844356,
+        "signal_yield": 113.98268032838519,
+        "background_yield": 768.6415036390144,
+        "ams": 3.990761596071298,
+        "confusion_matrix": [
+          [
+            7852,
+            36
+          ],
+          [
+            3058,
+            1054
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.88,
+        "roc_auc": 0.9039079950039859,
+        "average_precision": 0.8417673566628561,
+        "accuracy": 0.73825,
+        "precision": 0.948291782086796,
+        "recall": 0.2497568093385214,
+        "signal_yield": 101.40618232502915,
+        "background_yield": 1212.3262187738583,
+        "ams": 2.8617076508644437,
+        "confusion_matrix": [
+          [
+            7832,
+            56
+          ],
+          [
+            3085,
+            1027
+          ]
+        ]
+      },
+      "validation_threshold_curve": [
+        {
+          "threshold": 0.01,
+          "signal_yield": 687.2794738750797,
+          "background_yield": 364918.18147100986,
+          "ams": 1.13734818205797
+        },
+        {
+          "threshold": 0.02,
+          "signal_yield": 686.6734577398693,
+          "background_yield": 305181.87194166635,
+          "ams": 1.2425132902900826
+        },
+        {
+          "threshold": 0.03,
+          "signal_yield": 685.8283681564566,
+          "background_yield": 272064.3495053812,
+          "ams": 1.3142843642561628
+        },
+        {
+          "threshold": 0.04,
+          "signal_yield": 684.7328451568769,
+          "background_yield": 247795.82297620975,
+          "ams": 1.3748825027140295
+        },
+        {
+          "threshold": 0.05,
+          "signal_yield": 682.7396338685816,
+          "background_yield": 229265.1718193068,
+          "ams": 1.4251522838515809
+        },
+        {
+          "threshold": 0.060000000000000005,
+          "signal_yield": 682.2441723724264,
+          "background_yield": 213314.1392358643,
+          "ams": 1.4763474890363817
+        },
+        {
+          "threshold": 0.06999999999999999,
+          "signal_yield": 679.5756932674988,
+          "background_yield": 199032.2319683274,
+          "ams": 1.5223635286449846
+        },
+        {
+          "threshold": 0.08,
+          "signal_yield": 676.8299828647546,
+          "background_yield": 184722.69649305625,
+          "ams": 1.573775683001233
+        },
+        {
+          "threshold": 0.09,
+          "signal_yield": 674.0842898510119,
+          "background_yield": 170742.9174969983,
+          "ams": 1.630214565657695
+        },
+        {
+          "threshold": 0.09999999999999999,
+          "signal_yield": 668.0666758773469,
+          "background_yield": 160823.4492326395,
+          "ams": 1.6646823539653466
+        },
+        {
+          "threshold": 0.11,
+          "signal_yield": 664.6270370862444,
+          "background_yield": 149407.88993616897,
+          "ams": 1.7181268165227355
+        },
+        {
+          "threshold": 0.12,
+          "signal_yield": 659.0843113804242,
+          "background_yield": 138920.21976956062,
+          "ams": 1.7668503727697036
+        },
+        {
+          "threshold": 0.13,
+          "signal_yield": 655.4994486370517,
+          "background_yield": 131004.19270428694,
+          "ams": 1.8094709360518892
+        },
+        {
+          "threshold": 0.14,
+          "signal_yield": 652.832986522717,
+          "background_yield": 124305.66895421558,
+          "ams": 1.8499487981470013
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "signal_yield": 646.8393435179336,
+          "background_yield": 117454.18556475402,
+          "ams": 1.8855837792486003
+        },
+        {
+          "threshold": 0.16,
+          "signal_yield": 643.7305932913713,
+          "background_yield": 111324.47607437207,
+          "ams": 1.9273989017687754
+        },
+        {
+          "threshold": 0.17,
+          "signal_yield": 640.6519251664897,
+          "background_yield": 105894.35819620328,
+          "ams": 1.9666552386650804
+        },
+        {
+          "threshold": 0.18000000000000002,
+          "signal_yield": 636.941837020533,
+          "background_yield": 101207.97965018504,
+          "ams": 1.9999374373322019
+        },
+        {
+          "threshold": 0.19,
+          "signal_yield": 634.2513517703121,
+          "background_yield": 96684.16235324508,
+          "ams": 2.037452658394302
+        },
+        {
+          "threshold": 0.2,
+          "signal_yield": 629.3911770958841,
+          "background_yield": 91900.22201512713,
+          "ams": 2.0736917679521767
+        },
+        {
+          "threshold": 0.21000000000000002,
+          "signal_yield": 624.2053453030803,
+          "background_yield": 87331.65855580961,
+          "ams": 2.109602822881534
+        },
+        {
+          "threshold": 0.22,
+          "signal_yield": 618.9422474344569,
+          "background_yield": 83581.64989544632,
+          "ams": 2.138129726851397
+        },
+        {
+          "threshold": 0.23,
+          "signal_yield": 612.9246160717904,
+          "background_yield": 80488.2039306342,
+          "ams": 2.1575667068396314
+        },
+        {
+          "threshold": 0.24000000000000002,
+          "signal_yield": 607.37646764079,
+          "background_yield": 75948.27648595962,
+          "ams": 2.2008637826288373
+        },
+        {
+          "threshold": 0.25,
+          "signal_yield": 603.105029279825,
+          "background_yield": 72059.98070739297,
+          "ams": 2.243425799728026
+        },
+        {
+          "threshold": 0.26,
+          "signal_yield": 599.1318967167844,
+          "background_yield": 68885.9879054697,
+          "ams": 2.2792808484332037
+        },
+        {
+          "threshold": 0.27,
+          "signal_yield": 596.0844479975415,
+          "background_yield": 66558.4317054642,
+          "ams": 2.306892773859996
+        },
+        {
+          "threshold": 0.28,
+          "signal_yield": 592.7792652583703,
+          "background_yield": 63824.109716107414,
+          "ams": 2.34259121947451
+        },
+        {
+          "threshold": 0.29000000000000004,
+          "signal_yield": 587.7279590735034,
+          "background_yield": 61642.10387042797,
+          "ams": 2.3632766434396384
+        },
+        {
+          "threshold": 0.3,
+          "signal_yield": 580.1114104300012,
+          "background_yield": 59109.081875923715,
+          "ams": 2.3819882780647075
+        },
+        {
+          "threshold": 0.31,
+          "signal_yield": 574.2356922240406,
+          "background_yield": 56644.98894097838,
+          "ams": 2.4084627060505452
+        },
+        {
+          "threshold": 0.32,
+          "signal_yield": 568.7335035182135,
+          "background_yield": 54547.03362595424,
+          "ams": 2.430700728434561
+        },
+        {
+          "threshold": 0.33,
+          "signal_yield": 564.6664519032348,
+          "background_yield": 52003.67088939599,
+          "ams": 2.4714411266359635
+        },
+        {
+          "threshold": 0.34,
+          "signal_yield": 560.7485792707205,
+          "background_yield": 50132.84240951963,
+          "ams": 2.4995236684422943
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "signal_yield": 556.5676796101236,
+          "background_yield": 48018.69463782744,
+          "ams": 2.5347318850807192
+        },
+        {
+          "threshold": 0.36000000000000004,
+          "signal_yield": 551.3358707031448,
+          "background_yield": 46125.743302969815,
+          "ams": 2.56174514352787
+        },
+        {
+          "threshold": 0.37,
+          "signal_yield": 547.0923757302573,
+          "background_yield": 44739.09663543846,
+          "ams": 2.580995094542659
+        },
+        {
+          "threshold": 0.38,
+          "signal_yield": 539.4997980556368,
+          "background_yield": 42925.718295893035,
+          "ams": 2.5982216607333997
+        },
+        {
+          "threshold": 0.39,
+          "signal_yield": 534.3066482700699,
+          "background_yield": 41360.457057708954,
+          "ams": 2.6212870699005326
+        },
+        {
+          "threshold": 0.4,
+          "signal_yield": 529.6122707762223,
+          "background_yield": 39551.99928882683,
+          "ams": 2.656771735619614
+        },
+        {
+          "threshold": 0.41000000000000003,
+          "signal_yield": 525.3061804910442,
+          "background_yield": 38355.654470981506,
+          "ams": 2.6758060414565383
+        },
+        {
+          "threshold": 0.42000000000000004,
+          "signal_yield": 519.4857048266083,
+          "background_yield": 37032.36800313975,
+          "ams": 2.692860424942721
+        },
+        {
+          "threshold": 0.43,
+          "signal_yield": 515.3247863266959,
+          "background_yield": 35545.517010686905,
+          "ams": 2.726361796576415
+        },
+        {
+          "threshold": 0.44,
+          "signal_yield": 511.0533305767293,
+          "background_yield": 34229.479860158914,
+          "ams": 2.7550380998324018
+        },
+        {
+          "threshold": 0.45,
+          "signal_yield": 501.0133309082877,
+          "background_yield": 32769.61850884132,
+          "ams": 2.7602385238810525
+        },
+        {
+          "threshold": 0.46,
+          "signal_yield": 497.3898264325047,
+          "background_yield": 31429.407981832872,
+          "ams": 2.797825194296414
+        },
+        {
+          "threshold": 0.47000000000000003,
+          "signal_yield": 491.88030234491333,
+          "background_yield": 30296.279748136272,
+          "ams": 2.8178938679159877
+        },
+        {
+          "threshold": 0.48000000000000004,
+          "signal_yield": 486.6484934379345,
+          "background_yield": 29017.724632002042,
+          "ams": 2.848407508386411
+        },
+        {
+          "threshold": 0.49,
+          "signal_yield": 482.34235098575203,
+          "background_yield": 27806.246661131197,
+          "ams": 2.883753861704647
+        },
+        {
+          "threshold": 0.5,
+          "signal_yield": 478.4797904507683,
+          "background_yield": 26880.154600811464,
+          "ams": 2.9092869392321523
+        },
+        {
+          "threshold": 0.51,
+          "signal_yield": 472.5194533982225,
+          "background_yield": 25442.16002216663,
+          "ams": 2.9527170261687563
+        },
+        {
+          "threshold": 0.52,
+          "signal_yield": 465.804600240635,
+          "background_yield": 24811.309042143872,
+          "ams": 2.947416411554939
+        },
+        {
+          "threshold": 0.53,
+          "signal_yield": 458.0281916593371,
+          "background_yield": 23798.764548723586,
+          "ams": 2.958967151885107
+        },
+        {
+          "threshold": 0.54,
+          "signal_yield": 454.07901267617666,
+          "background_yield": 22533.356839258617,
+          "ams": 3.0142124903341467
+        },
+        {
+          "threshold": 0.55,
+          "signal_yield": 446.1534077234129,
+          "background_yield": 21748.763320307804,
+          "ams": 3.014345169560585
+        },
+        {
+          "threshold": 0.56,
+          "signal_yield": 441.0114585041691,
+          "background_yield": 20700.18331902753,
+          "ams": 3.0537071308759067
+        },
+        {
+          "threshold": 0.5700000000000001,
+          "signal_yield": 436.43822965970105,
+          "background_yield": 19698.5405547711,
+          "ams": 3.097450473872692
+        },
+        {
+          "threshold": 0.5800000000000001,
+          "signal_yield": 426.4221661821381,
+          "background_yield": 18768.174260240743,
+          "ams": 3.1001428120181522
+        },
+        {
+          "threshold": 0.59,
+          "signal_yield": 420.2260490879527,
+          "background_yield": 17908.274351893248,
+          "ams": 3.1271625278617043
+        },
+        {
+          "threshold": 0.6,
+          "signal_yield": 413.61037321245453,
+          "background_yield": 17046.24717259129,
+          "ams": 3.1543395293156857
+        },
+        {
+          "threshold": 0.61,
+          "signal_yield": 409.33152991371935,
+          "background_yield": 16434.57290517066,
+          "ams": 3.1789005979963516
+        },
+        {
+          "threshold": 0.62,
+          "signal_yield": 404.34614722570876,
+          "background_yield": 15477.559642444254,
+          "ams": 3.2351043778001363
+        },
+        {
+          "threshold": 0.63,
+          "signal_yield": 397.2043999050441,
+          "background_yield": 14358.961395856768,
+          "ams": 3.2985164875735444
+        },
+        {
+          "threshold": 0.64,
+          "signal_yield": 391.2473388700596,
+          "background_yield": 13778.287745733931,
+          "ams": 3.31635872734217
+        },
+        {
+          "threshold": 0.65,
+          "signal_yield": 385.17642978945685,
+          "background_yield": 12980.966898998724,
+          "ams": 3.3628984523702905
+        },
+        {
+          "threshold": 0.66,
+          "signal_yield": 378.73188687471185,
+          "background_yield": 11665.023662021114,
+          "ams": 3.4864216908577896
+        },
+        {
+          "threshold": 0.67,
+          "signal_yield": 368.3515419353639,
+          "background_yield": 10952.237399297308,
+          "ams": 3.4987063292770535
+        },
+        {
+          "threshold": 0.68,
+          "signal_yield": 362.08349454553206,
+          "background_yield": 10228.733627053316,
+          "ams": 3.557586825354692
+        },
+        {
+          "threshold": 0.6900000000000001,
+          "signal_yield": 353.91477416936436,
+          "background_yield": 9960.694883342732,
+          "ams": 3.5236810332765103
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "signal_yield": 345.50304270380144,
+          "background_yield": 9627.912775368515,
+          "ams": 3.498614104043737
+        },
+        {
+          "threshold": 0.7100000000000001,
+          "signal_yield": 336.2447887378429,
+          "background_yield": 9069.005635586225,
+          "ams": 3.507423338653102
+        },
+        {
+          "threshold": 0.72,
+          "signal_yield": 328.83592024688977,
+          "background_yield": 8275.257910997681,
+          "ams": 3.5891423500341437
+        },
+        {
+          "threshold": 0.73,
+          "signal_yield": 322.17228504462685,
+          "background_yield": 7769.782146924116,
+          "ams": 3.6278349383522634
+        },
+        {
+          "threshold": 0.74,
+          "signal_yield": 312.0748961270415,
+          "background_yield": 7238.67419491138,
+          "ams": 3.639628436811133
+        },
+        {
+          "threshold": 0.75,
+          "signal_yield": 299.42358994078245,
+          "background_yield": 6885.848112689655,
+          "ams": 3.580088555576703
+        },
+        {
+          "threshold": 0.76,
+          "signal_yield": 288.1248791503998,
+          "background_yield": 6192.113405766615,
+          "ams": 3.6307737430857663
+        },
+        {
+          "threshold": 0.77,
+          "signal_yield": 277.9962186601713,
+          "background_yield": 5751.077518521668,
+          "ams": 3.6337003231965097
+        },
+        {
+          "threshold": 0.78,
+          "signal_yield": 262.9947203275933,
+          "background_yield": 5085.748546668754,
+          "ams": 3.653170637588735
+        },
+        {
+          "threshold": 0.79,
+          "signal_yield": 250.0856975104075,
+          "background_yield": 4691.824039190675,
+          "ams": 3.6155317217758807
+        },
+        {
+          "threshold": 0.8,
+          "signal_yield": 238.70970325520398,
+          "background_yield": 4333.228264763731,
+          "ams": 3.5896855953640223
+        },
+        {
+          "threshold": 0.81,
+          "signal_yield": 226.56056710123562,
+          "background_yield": 3903.7699265899473,
+          "ams": 3.5873614825482085
+        },
+        {
+          "threshold": 0.8200000000000001,
+          "signal_yield": 213.41178242822872,
+          "background_yield": 3602.22990108856,
+          "ams": 3.5167061900469507
+        },
+        {
+          "threshold": 0.8300000000000001,
+          "signal_yield": 194.56439392578727,
+          "background_yield": 3290.1225874690995,
+          "ams": 3.3543805032616154
+        },
+        {
+          "threshold": 0.8400000000000001,
+          "signal_yield": 177.41915935047393,
+          "background_yield": 2816.4431673899535,
+          "ams": 3.3031552753866165
+        },
+        {
+          "threshold": 0.85,
+          "signal_yield": 161.78632794182835,
+          "background_yield": 2353.9180546446432,
+          "ams": 3.2906446230623154
+        },
+        {
+          "threshold": 0.86,
+          "signal_yield": 147.40675015194063,
+          "background_yield": 1783.3827477959917,
+          "ams": 3.434692829853703
+        },
+        {
+          "threshold": 0.87,
+          "signal_yield": 133.9948609008296,
+          "background_yield": 1309.9977255910958,
+          "ams": 3.628193027394157
+        },
+        {
+          "threshold": 0.88,
+          "signal_yield": 113.98268032838519,
+          "background_yield": 768.6415036390144,
+          "ams": 3.990761596071298
+        },
+        {
+          "threshold": 0.89,
+          "signal_yield": 98.87988479008604,
+          "background_yield": 655.6548163814041,
+          "ams": 3.743058938552266
+        },
+        {
+          "threshold": 0.9,
+          "signal_yield": 80.43532454281687,
+          "background_yield": 493.39845304754994,
+          "ams": 3.4953883440307645
+        },
+        {
+          "threshold": 0.91,
+          "signal_yield": 58.06427047031354,
+          "background_yield": 375.8074015708416,
+          "ams": 2.8862774832826537
+        },
+        {
+          "threshold": 0.92,
+          "signal_yield": 42.475244085206455,
+          "background_yield": 307.6432801299229,
+          "ams": 2.332873730168327
+        },
+        {
+          "threshold": 0.93,
+          "signal_yield": 32.51166698492209,
+          "background_yield": 126.55850817139584,
+          "ams": 2.6814473869158553
+        },
+        {
+          "threshold": 0.9400000000000001,
+          "signal_yield": 22.76426950689625,
+          "background_yield": 84.4998754665,
+          "ams": 2.256063921155321
+        },
+        {
+          "threshold": 0.9500000000000001,
+          "signal_yield": 17.4096677072325,
+          "background_yield": 12.702894820979166,
+          "ams": 3.2931102349913903
+        },
+        {
+          "threshold": 0.9600000000000001,
+          "signal_yield": 10.790148713805625,
+          "background_yield": 9.425537298339583,
+          "ams": 2.2619967292629175
+        },
+        {
+          "threshold": 0.97,
+          "signal_yield": 6.921832404308958,
+          "background_yield": 9.425537298339583,
+          "ams": 1.4888358540595608
+        },
+        {
+          "threshold": 0.98,
+          "signal_yield": 4.395465313360001,
+          "background_yield": 0.0,
+          "ams": 1.3032329089549963
+        },
+        {
+          "threshold": 0.99,
+          "signal_yield": 1.3274429500479161,
+          "background_yield": 0.0,
+          "ams": 0.4109660787100327
+        }
+      ]
+    },
+    "Neural network": {
+      "slug": "neural_network",
+      "seconds": 1.0159406250004395,
+      "validation": {
+        "threshold": 0.81,
+        "roc_auc": 0.9004923500998412,
+        "average_precision": 0.8366415292143506,
+        "accuracy": 0.7813333333333333,
+        "precision": 0.9137931034482759,
+        "recall": 0.39956225680933855,
+        "signal_yield": 233.06176402621207,
+        "background_yield": 4331.28216017221,
+        "ams": 3.5062579397903266,
+        "confusion_matrix": [
+          [
+            7733,
+            155
+          ],
+          [
+            2469,
+            1643
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.81,
+        "roc_auc": 0.8999408240167796,
+        "average_precision": 0.8353155748915454,
+        "accuracy": 0.7786666666666666,
+        "precision": 0.9112994350282486,
+        "recall": 0.39226653696498054,
+        "signal_yield": 213.82231782724207,
+        "background_yield": 5102.596018943615,
+        "ams": 2.969931224830015,
+        "confusion_matrix": [
+          [
+            7731,
+            157
+          ],
+          [
+            2499,
+            1613
+          ]
+        ]
+      },
+      "validation_threshold_curve": [
+        {
+          "threshold": 0.01,
+          "signal_yield": 686.1986042500274,
+          "background_yield": 328784.8462326368,
+          "ams": 1.196289722508835
+        },
+        {
+          "threshold": 0.02,
+          "signal_yield": 685.1583933479784,
+          "background_yield": 285402.32360693195,
+          "ams": 1.2819792622489534
+        },
+        {
+          "threshold": 0.03,
+          "signal_yield": 684.5690649668896,
+          "background_yield": 256924.04360720224,
+          "ams": 1.3499378083360458
+        },
+        {
+          "threshold": 0.04,
+          "signal_yield": 682.6324595810961,
+          "background_yield": 233116.09406311513,
+          "ams": 1.413122301662611
+        },
+        {
+          "threshold": 0.05,
+          "signal_yield": 681.0754774392336,
+          "background_yield": 217242.9414218603,
+          "ams": 1.460446771472994
+        },
+        {
+          "threshold": 0.060000000000000005,
+          "signal_yield": 679.0748959911709,
+          "background_yield": 202349.0275820113,
+          "ams": 1.5087377425647666
+        },
+        {
+          "threshold": 0.06999999999999999,
+          "signal_yield": 676.9145937173239,
+          "background_yield": 191808.65229078007,
+          "ams": 1.5446615175440594
+        },
+        {
+          "threshold": 0.08,
+          "signal_yield": 674.5884073178896,
+          "background_yield": 179809.33776863932,
+          "ams": 1.589825558356054
+        },
+        {
+          "threshold": 0.09,
+          "signal_yield": 671.0661920538121,
+          "background_yield": 169505.61677682959,
+          "ams": 1.6288246676296203
+        },
+        {
+          "threshold": 0.09999999999999999,
+          "signal_yield": 667.1703429555923,
+          "background_yield": 160199.3653143471,
+          "ams": 1.6656807762933534
+        },
+        {
+          "threshold": 0.11,
+          "signal_yield": 664.2201240838517,
+          "background_yield": 150863.64359721905,
+          "ams": 1.7087839005052916
+        },
+        {
+          "threshold": 0.12,
+          "signal_yield": 662.3614731814963,
+          "background_yield": 142208.36952922936,
+          "ams": 1.7550141696389203
+        },
+        {
+          "threshold": 0.13,
+          "signal_yield": 658.9497777784713,
+          "background_yield": 135947.41833668074,
+          "ams": 1.7856675566836155
+        },
+        {
+          "threshold": 0.14,
+          "signal_yield": 653.6626915519648,
+          "background_yield": 129137.15449761282,
+          "ams": 1.8173791390372056
+        },
+        {
+          "threshold": 0.15000000000000002,
+          "signal_yield": 650.1164531520013,
+          "background_yield": 122044.80235047854,
+          "ams": 1.8592117874782597
+        },
+        {
+          "threshold": 0.16,
+          "signal_yield": 645.4327740024866,
+          "background_yield": 115724.5972531251,
+          "ams": 1.8954681685015657
+        },
+        {
+          "threshold": 0.17,
+          "signal_yield": 641.220620158248,
+          "background_yield": 110503.94975008554,
+          "ams": 1.9269913459430648
+        },
+        {
+          "threshold": 0.18000000000000002,
+          "signal_yield": 638.2870020956217,
+          "background_yield": 106284.05346303944,
+          "ams": 1.9558148222866274
+        },
+        {
+          "threshold": 0.19,
+          "signal_yield": 634.082166244146,
+          "background_yield": 100397.63736700018,
+          "ams": 1.9989688341882046
+        },
+        {
+          "threshold": 0.2,
+          "signal_yield": 628.8889816805763,
+          "background_yield": 95892.96474148546,
+          "ams": 2.0285436238145556
+        },
+        {
+          "threshold": 0.21000000000000002,
+          "signal_yield": 626.6693253339971,
+          "background_yield": 91723.96105262577,
+          "ams": 2.0667122524911137
+        },
+        {
+          "threshold": 0.22,
+          "signal_yield": 622.6275906598756,
+          "background_yield": 88933.45878094224,
+          "ams": 2.08528700569153
+        },
+        {
+          "threshold": 0.23,
+          "signal_yield": 620.8074945449234,
+          "background_yield": 83848.49648776886,
+          "ams": 2.141158824390316
+        },
+        {
+          "threshold": 0.24000000000000002,
+          "signal_yield": 616.4221559713359,
+          "background_yield": 80279.0133654603,
+          "ams": 2.1726805536568468
+        },
+        {
+          "threshold": 0.25,
+          "signal_yield": 612.5502430639948,
+          "background_yield": 77702.08589496367,
+          "ams": 2.1944636244529216
+        },
+        {
+          "threshold": 0.26,
+          "signal_yield": 608.054349851352,
+          "background_yield": 75893.0486089995,
+          "ams": 2.204116172680824
+        },
+        {
+          "threshold": 0.27,
+          "signal_yield": 603.7555949479381,
+          "background_yield": 71646.45102931008,
+          "ams": 2.252295422236612
+        },
+        {
+          "threshold": 0.28,
+          "signal_yield": 599.7511734232529,
+          "background_yield": 68306.89901327135,
+          "ams": 2.2912550908322284
+        },
+        {
+          "threshold": 0.29000000000000004,
+          "signal_yield": 593.7668306238224,
+          "background_yield": 65792.89352621761,
+          "ams": 2.31122515939614
+        },
+        {
+          "threshold": 0.3,
+          "signal_yield": 589.4920119112876,
+          "background_yield": 63087.68581477882,
+          "ams": 2.3431336976844563
+        },
+        {
+          "threshold": 0.31,
+          "signal_yield": 583.7540953308253,
+          "background_yield": 60767.493562341966,
+          "ams": 2.364098381076728
+        },
+        {
+          "threshold": 0.32,
+          "signal_yield": 577.8783423468617,
+          "background_yield": 58149.367399003895,
+          "ams": 2.392267559868565
+        },
+        {
+          "threshold": 0.33,
+          "signal_yield": 572.8270361619948,
+          "background_yield": 55819.456421400784,
+          "ams": 2.4202022993280683
+        },
+        {
+          "threshold": 0.34,
+          "signal_yield": 567.9448553422737,
+          "background_yield": 53056.06374025092,
+          "ams": 2.46108039808739
+        },
+        {
+          "threshold": 0.35000000000000003,
+          "signal_yield": 562.5638674528307,
+          "background_yield": 50398.91710136962,
+          "ams": 2.5009980347350464
+        },
+        {
+          "threshold": 0.36000000000000004,
+          "signal_yield": 555.8896034622406,
+          "background_yield": 48213.884482597336,
+          "ams": 2.5265405470602444
+        },
+        {
+          "threshold": 0.37,
+          "signal_yield": 547.623705405575,
+          "background_yield": 46602.940928254815,
+          "ams": 2.531523281775101
+        },
+        {
+          "threshold": 0.38,
+          "signal_yield": 541.4809008073287,
+          "background_yield": 44709.687241481035,
+          "ams": 2.555411525188914
+        },
+        {
+          "threshold": 0.39,
+          "signal_yield": 536.4621947780793,
+          "background_yield": 43182.60545878284,
+          "ams": 2.5759599886741027
+        },
+        {
+          "threshold": 0.4,
+          "signal_yield": 531.7678346732329,
+          "background_yield": 41766.68364947026,
+          "ams": 2.5961968878481785
+        },
+        {
+          "threshold": 0.41000000000000003,
+          "signal_yield": 527.4304554264102,
+          "background_yield": 40238.76598810192,
+          "ams": 2.6232792032538184
+        },
+        {
+          "threshold": 0.42000000000000004,
+          "signal_yield": 520.7635094285831,
+          "background_yield": 38414.740701813585,
+          "ams": 2.650687242746573
+        },
+        {
+          "threshold": 0.43,
+          "signal_yield": 514.5194677856358,
+          "background_yield": 36567.80893313505,
+          "ams": 2.6839816695894405
+        },
+        {
+          "threshold": 0.44,
+          "signal_yield": 508.954718545521,
+          "background_yield": 35049.3886178275,
+          "ams": 2.711635136110086
+        },
+        {
+          "threshold": 0.45,
+          "signal_yield": 503.0017168747396,
+          "background_yield": 33251.98376989666,
+          "ams": 2.7510993345605614
+        },
+        {
+          "threshold": 0.46,
+          "signal_yield": 497.03941499860514,
+          "background_yield": 32139.13360248121,
+          "ams": 2.764985457287722
+        },
+        {
+          "threshold": 0.47000000000000003,
+          "signal_yield": 489.13779840372456,
+          "background_yield": 30928.609280084216,
+          "ams": 2.773591200891513
+        },
+        {
+          "threshold": 0.48000000000000004,
+          "signal_yield": 480.284562172576,
+          "background_yield": 30270.85757953689,
+          "ams": 2.7527863484301447
+        },
+        {
+          "threshold": 0.49,
+          "signal_yield": 471.55848138959726,
+          "background_yield": 29079.85548844702,
+          "ams": 2.757386964130427
+        },
+        {
+          "threshold": 0.5,
+          "signal_yield": 464.7018020203112,
+          "background_yield": 28229.6921720615,
+          "ams": 2.757780894393733
+        },
+        {
+          "threshold": 0.51,
+          "signal_yield": 457.6738331892589,
+          "background_yield": 27175.042018246437,
+          "ams": 2.768083998020283
+        },
+        {
+          "threshold": 0.52,
+          "signal_yield": 452.68111511948393,
+          "background_yield": 26118.376924294476,
+          "ams": 2.792475007452838
+        },
+        {
+          "threshold": 0.53,
+          "signal_yield": 447.6297915456156,
+          "background_yield": 25385.27921147769,
+          "ams": 2.800748215257656
+        },
+        {
+          "threshold": 0.54,
+          "signal_yield": 441.6141597845406,
+          "background_yield": 23908.587763504525,
+          "ams": 2.8467344611519416
+        },
+        {
+          "threshold": 0.55,
+          "signal_yield": 436.8958287108127,
+          "background_yield": 22903.81413203981,
+          "ams": 2.877118719540771
+        },
+        {
+          "threshold": 0.56,
+          "signal_yield": 430.4126614526587,
+          "background_yield": 21343.762176231787,
+          "ams": 2.935611493192076
+        },
+        {
+          "threshold": 0.5700000000000001,
+          "signal_yield": 426.3935517754433,
+          "background_yield": 20523.49001724861,
+          "ams": 2.965421704144888
+        },
+        {
+          "threshold": 0.5800000000000001,
+          "signal_yield": 418.85758000332476,
+          "background_yield": 19552.30742894454,
+          "ams": 2.9841281391534236
+        },
+        {
+          "threshold": 0.59,
+          "signal_yield": 410.4884279113652,
+          "background_yield": 18591.51619717021,
+          "ams": 2.998755571717177
+        },
+        {
+          "threshold": 0.6,
+          "signal_yield": 402.96902217035813,
+          "background_yield": 17971.06720534979,
+          "ams": 2.994013586558748
+        },
+        {
+          "threshold": 0.61,
+          "signal_yield": 396.46722911848104,
+          "background_yield": 16937.38255942004,
+          "ams": 3.0337215248578984
+        },
+        {
+          "threshold": 0.62,
+          "signal_yield": 389.61249718378207,
+          "background_yield": 16315.85730911879,
+          "ams": 3.037253690971014
+        },
+        {
+          "threshold": 0.63,
+          "signal_yield": 382.85699469817683,
+          "background_yield": 15865.925210203552,
+          "ams": 3.0264630900842473
+        },
+        {
+          "threshold": 0.64,
+          "signal_yield": 377.856923857636,
+          "background_yield": 14800.639164415334,
+          "ams": 3.091785300017274
+        },
+        {
+          "threshold": 0.65,
+          "signal_yield": 370.5825635856186,
+          "background_yield": 14199.23969101268,
+          "ams": 3.095479948976088
+        },
+        {
+          "threshold": 0.66,
+          "signal_yield": 364.9072249284454,
+          "background_yield": 13475.405342204722,
+          "ams": 3.1283062316473664
+        },
+        {
+          "threshold": 0.67,
+          "signal_yield": 355.7116706087862,
+          "background_yield": 12620.355240526736,
+          "ams": 3.1504360964888423
+        },
+        {
+          "threshold": 0.68,
+          "signal_yield": 348.9195339863779,
+          "background_yield": 11630.118236125898,
+          "ams": 3.218090363359906
+        },
+        {
+          "threshold": 0.6900000000000001,
+          "signal_yield": 341.70379660745516,
+          "background_yield": 11102.906353589877,
+          "ams": 3.2250228430345613
+        },
+        {
+          "threshold": 0.7000000000000001,
+          "signal_yield": 334.7458106374622,
+          "background_yield": 10545.566804757551,
+          "ams": 3.2411774338190003
+        },
+        {
+          "threshold": 0.7100000000000001,
+          "signal_yield": 327.1491388206358,
+          "background_yield": 9510.452952633761,
+          "ams": 3.333939505031199
+        },
+        {
+          "threshold": 0.72,
+          "signal_yield": 319.90611967726727,
+          "background_yield": 9058.554851103048,
+          "ams": 3.3398703530761966
+        },
+        {
+          "threshold": 0.73,
+          "signal_yield": 311.33776951346687,
+          "background_yield": 8537.75220930312,
+          "ams": 3.3473479895108644
+        },
+        {
+          "threshold": 0.74,
+          "signal_yield": 300.8907872866266,
+          "background_yield": 8029.940798309702,
+          "ams": 3.3350837956766886
+        },
+        {
+          "threshold": 0.75,
+          "signal_yield": 293.2022735694752,
+          "background_yield": 7170.349097657341,
+          "ams": 3.436990270722766
+        },
+        {
+          "threshold": 0.76,
+          "signal_yield": 282.3544453000527,
+          "background_yield": 6626.259977611256,
+          "ams": 3.4418822964774978
+        },
+        {
+          "threshold": 0.77,
+          "signal_yield": 272.77790437548543,
+          "background_yield": 6030.377386469048,
+          "ams": 3.483826575026695
+        },
+        {
+          "threshold": 0.78,
+          "signal_yield": 261.6902714782231,
+          "background_yield": 5652.533383905382,
+          "ams": 3.4513375069266887
+        },
+        {
+          "threshold": 0.79,
+          "signal_yield": 252.2848809034104,
+          "background_yield": 5256.597026884401,
+          "ams": 3.4491565422464467
+        },
+        {
+          "threshold": 0.8,
+          "signal_yield": 242.37860610726247,
+          "background_yield": 4821.927103295706,
+          "ams": 3.4582983516930534
+        },
+        {
+          "threshold": 0.81,
+          "signal_yield": 233.06176402621207,
+          "background_yield": 4331.28216017221,
+          "ams": 3.5062579397903266
+        },
+        {
+          "threshold": 0.8200000000000001,
+          "signal_yield": 223.13750767097122,
+          "background_yield": 4019.3754444138704,
+          "ams": 3.4835119531793954
+        },
+        {
+          "threshold": 0.8300000000000001,
+          "signal_yield": 209.27152943734455,
+          "background_yield": 3623.7409442007743,
+          "ams": 3.4390803744406817
+        },
+        {
+          "threshold": 0.8400000000000001,
+          "signal_yield": 196.14137995304645,
+          "background_yield": 3320.1377708256537,
+          "ams": 3.366325841627063
+        },
+        {
+          "threshold": 0.85,
+          "signal_yield": 184.69876579935206,
+          "background_yield": 2884.0560901230456,
+          "ams": 3.397709614608486
+        },
+        {
+          "threshold": 0.86,
+          "signal_yield": 176.67115784424686,
+          "background_yield": 2649.4070166461624,
+          "ams": 3.3889698851211763
+        },
+        {
+          "threshold": 0.87,
+          "signal_yield": 161.43587907162083,
+          "background_yield": 2332.517722033025,
+          "ams": 3.298230958559455
+        },
+        {
+          "threshold": 0.88,
+          "signal_yield": 150.45675843980376,
+          "background_yield": 2116.5497102311083,
+          "ams": 3.2252943169820987
+        },
+        {
+          "threshold": 0.89,
+          "signal_yield": 138.05305994945957,
+          "background_yield": 1839.676099815796,
+          "ams": 3.171212441778322
+        },
+        {
+          "threshold": 0.9,
+          "signal_yield": 120.79727073509082,
+          "background_yield": 1501.4355556955456,
+          "ams": 3.067082482549659
+        },
+        {
+          "threshold": 0.91,
+          "signal_yield": 106.41566796059436,
+          "background_yield": 1303.4251515854771,
+          "ams": 2.8979475083921225
+        },
+        {
+          "threshold": 0.92,
+          "signal_yield": 89.23375647645916,
+          "background_yield": 998.3306143986167,
+          "ams": 2.770147894149517
+        },
+        {
+          "threshold": 0.93,
+          "signal_yield": 71.99787886676896,
+          "background_yield": 798.3285471846938,
+          "ams": 2.4960988896911096
+        },
+        {
+          "threshold": 0.9400000000000001,
+          "signal_yield": 53.45194246278708,
+          "background_yield": 490.69221798469374,
+          "ams": 2.3480735642534474
+        },
+        {
+          "threshold": 0.9500000000000001,
+          "signal_yield": 38.95978504923521,
+          "background_yield": 358.48482813847914,
+          "ams": 1.9953073387079474
+        },
+        {
+          "threshold": 0.9600000000000001,
+          "signal_yield": 21.642365337489164,
+          "background_yield": 108.38037163285415,
+          "ams": 1.932726846311798
+        },
+        {
+          "threshold": 0.97,
+          "signal_yield": 12.116077137574166,
+          "background_yield": 73.34679991160415,
+          "ams": 1.2967923458097645
+        },
+        {
+          "threshold": 0.98,
+          "signal_yield": 6.568179730851042,
+          "background_yield": 73.34679991160415,
+          "ams": 0.7102978783027843
+        },
+        {
+          "threshold": 0.99,
+          "signal_yield": 3.5188874952708336,
+          "background_yield": 0.0,
+          "ams": 1.0555504994948832
+        }
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.12.5",
+    "sklearn": "1.9.1"
+  },
+  "selection": "Highest validation AMS on a fixed 99-threshold grid. Test never used for selection.",
+  "weighting": "Unweighted training and classification metrics; event-weighted AMS, scaled to original training-pool exposure.",
+  "selected_model": "XGBoost",
+  "xgb_importance": {
+    "DER_mass_MMC": 0.11231724172830582,
+    "DER_mass_transverse_met_lep": 0.16768942773342133,
+    "DER_mass_vis": 0.07010163366794586,
+    "DER_pt_h": 0.017668483778834343,
+    "DER_deltaeta_jet_jet": 0.06527974456548691,
+    "DER_mass_jet_jet": 0.02320689707994461,
+    "DER_prodeta_jet_jet": 0.023182518780231476,
+    "DER_deltar_tau_lep": 0.03301128372550011,
+    "DER_pt_tot": 0.010061566717922688,
+    "DER_sum_pt": 0.02057405188679695,
+    "DER_pt_ratio_lep_tau": 0.01994783617556095,
+    "DER_met_phi_centrality": 0.06949920207262039,
+    "DER_lep_eta_centrality": 0.029185546562075615,
+    "PRI_tau_pt": 0.05127328634262085,
+    "PRI_tau_eta": 0.012519899755716324,
+    "PRI_tau_phi": 0.00769394775852561,
+    "PRI_lep_pt": 0.0077632092870771885,
+    "PRI_lep_eta": 0.01559432689100504,
+    "PRI_lep_phi": 0.005991160403937101,
+    "PRI_met": 0.0201251357793808,
+    "PRI_met_phi": 0.005787943955510855,
+    "PRI_met_sumet": 0.008753905072808266,
+    "PRI_jet_num": 0.024354441091418266,
+    "PRI_jet_leading_pt": 0.01266084797680378,
+    "PRI_jet_leading_eta": 0.018714625388383865,
+    "PRI_jet_leading_phi": 0.006615736521780491,
+    "PRI_jet_subleading_pt": 0.008937920443713665,
+    "PRI_jet_subleading_eta": 0.0069244783371686935,
+    "PRI_jet_subleading_phi": 0.006835950538516045,
+    "PRI_jet_all_pt": 0.011425880715250969
+  },
+  "data_summary": {
+    "signal_fraction": 0.3426666666666667,
+    "missing_fraction": {
+      "DER_mass_MMC": 0.15011666666666668,
+      "DER_mass_transverse_met_lep": 0.0,
+      "DER_mass_vis": 0.0,
+      "DER_pt_h": 0.0,
+      "DER_deltaeta_jet_jet": 0.7068833333333333,
+      "DER_mass_jet_jet": 0.7068833333333333,
+      "DER_prodeta_jet_jet": 0.7068833333333333,
+      "DER_deltar_tau_lep": 0.0,
+      "DER_pt_tot": 0.0,
+      "DER_sum_pt": 0.0,
+      "DER_pt_ratio_lep_tau": 0.0,
+      "DER_met_phi_centrality": 0.0,
+      "DER_lep_eta_centrality": 0.7068833333333333,
+      "PRI_tau_pt": 0.0,
+      "PRI_tau_eta": 0.0,
+      "PRI_tau_phi": 0.0,
+      "PRI_lep_pt": 0.0,
+      "PRI_lep_eta": 0.0,
+      "PRI_lep_phi": 0.0,
+      "PRI_met": 0.0,
+      "PRI_met_phi": 0.0,
+      "PRI_met_sumet": 0.0,
+      "PRI_jet_num": 0.0,
+      "PRI_jet_leading_pt": 0.39676666666666666,
+      "PRI_jet_leading_eta": 0.39676666666666666,
+      "PRI_jet_leading_phi": 0.39676666666666666,
+      "PRI_jet_subleading_pt": 0.7068833333333333,
+      "PRI_jet_subleading_eta": 0.7068833333333333,
+      "PRI_jet_subleading_phi": 0.7068833333333333,
+      "PRI_jet_all_pt": 0.0
+    }
+  }
+}

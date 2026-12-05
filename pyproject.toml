@@ -1,0 +1,23 @@
+[project]
+name = "higgs-signal-lab"
+version = "0.1.0"
+description = "An interactive particle-physics ML lab using the ATLAS Higgs challenge"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2,<3", "pandas>=2,<4", "scikit-learn>=1.7,<2", "xgboost>=3,<4", "streamlit>=1.40,<2", "plotly>=6,<8", "joblib>=1.4,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
